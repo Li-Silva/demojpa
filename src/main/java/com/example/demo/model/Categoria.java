@@ -10,7 +10,6 @@ import jakarta.persistence.GenerationType;
 @Table(name="categoria")
 public class Categoria {
 	
-
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer id;
@@ -39,9 +38,5 @@ public class Categoria {
 
     public void setDescripcion(String descripcion) {
         this.descripcion = descripcion;
-    }
-    
-    
-    
- 
+    } 
 }
